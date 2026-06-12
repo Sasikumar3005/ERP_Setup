@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CRM Suite — Lead to Cash</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ═══ SIDEBAR ═══ -->
+<aside class="sb">
+  <div class="sb-logo">
+    <div class="sb-logo-icon">C</div>
+    <div>
+      <div class="sb-logo-txt">CRM Suite</div>
+      <div class="sb-logo-sub">Lead-to-Cash + Tickets</div>
+    </div>
+  </div>
+  <nav class="sb-nav">
+    <div class="sb-grp-lbl">Overview</div>
+    <div class="sb-item active" onclick="show('dashboard',this)"><span class="sb-ic">📊</span>Dashboard</div>
+    <div class="sb-item" onclick="show('pipeline',this)"><span class="sb-ic">🧭</span>Pipeline</div>
+    <div class="sb-item" onclick="show('analytics',this)"><span class="sb-ic">📈</span>Analytics</div>
+
+    <div class="sb-grp-lbl">Lead Management</div>
+    <div class="sb-item" onclick="show('leads',this)"><span class="sb-ic">🧲</span>Leads</div>
+    <div class="sb-item" onclick="openAssignQueue()"><span class="sb-ic">📥</span>To Be Assigned</div>
+
+    <div class="sb-grp-lbl">Sales</div>
+    <div class="sb-item" onclick="show('opportunities',this)"><span class="sb-ic">🎯</span>Opportunities</div>
+    <div class="sb-item" onclick="show('quotations',this)"><span class="sb-ic">📄</span>Quotations</div>
+    <div class="sb-item" onclick="show('approvals',this)"><span class="sb-ic">✅</span>Approvals</div>
+
+    <div class="sb-grp-lbl">Accounts</div>
+    <div class="sb-item" onclick="show('accounts',this)"><span class="sb-ic">🏢</span>Customers / CRM</div>
+
+    <div class="sb-grp-lbl">Support</div>
+    <div class="sb-item" onclick="show('tickets',this)"><span class="sb-ic">🎫</span>Tickets</div>
+  </nav>
+  <div class="sb-foot">
+    <div class="sb-av">SK</div>
+    <div>
+      <div class="sb-uname">Sasikumar</div>
+      <div class="sb-urole">Sales Manager</div>
+    </div>
+  </div>
+</aside>
+
+<!-- ═══ MAIN ═══ -->
+<div class="main">
+  <div class="topbar">
+    <div class="tb-titlewrap">
+      <div class="tb-title" id="tb-title">Sales Dashboard</div>
+      <div class="tb-sub"><span class="live-dot ld-g"></span>Live · Jun 11, 2026</div>
+    </div>
+    <div class="search-box">
+      <span>🔍</span>
+      <input type="text" placeholder="Search modules, records...">
+    </div>
+    <div class="notif-bell" onclick="toggleNotifPanel()">🔔<span class="notif-count">5</span></div>
+    <div class="avatar" style="background:linear-gradient(135deg,var(--bl),var(--cy))">JS</div>
+  </div>
+
+  <div class="content">
+
+    <!-- ═══ DASHBOARD (Executive view, slide 2) ═══ -->
+    <div id="view-dashboard" class="view active"></div>
+
+    <!-- ═══ PIPELINE BOARD ═══ -->
+    <div id="view-pipeline" class="view"></div>
+
+    <!-- ═══ ANALYTICS ═══ -->
+    <div id="view-analytics" class="view"></div>
+
+    <!-- ═══ LEADS LIST ═══ -->
+    <div id="view-leads" class="view"></div>
+
+    <!-- ═══ LEAD DETAIL ═══ -->
+    <div id="view-lead-detail" class="view"></div>
+
+    <!-- ═══ OPPORTUNITIES ═══ -->
+    <div id="view-opportunities" class="view"></div>
+
+    <!-- ═══ OPPORTUNITY DETAIL ═══ -->
+    <div id="view-opp-detail" class="view"></div>
+
+    <!-- ═══ QUOTATIONS ═══ -->
+    <div id="view-quotations" class="view"></div>
+
+    <!-- ═══ APPROVALS ═══ -->
+    <div id="view-approvals" class="view"></div>
+
+    <!-- ═══ ACCOUNTS ═══ -->
+    <div id="view-accounts" class="view"></div>
+
+    <!-- ═══ TICKETS ═══ -->
+    <div id="view-tickets" class="view"></div>
+
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="leads.js"></script>
+<script src="opportunities.js"></script>
+<script src="quotations.js"></script>
+<script src="accounts.js"></script>
+<script src="tickets.js"></script>
+<script src="dashboard.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
